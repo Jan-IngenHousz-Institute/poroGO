@@ -60,6 +60,9 @@
 - RH: clear leaf detection (~30x blank sd).
 - CO2 signal: leaf differs from blank by ~0.10 % (~3-4x blank sd, consistent sign) -> suggestive, not proven.
   Could be CO2 or a humidity effect on the film (largest dRH cycle had the largest dR).
+- Re-analysed with `script/analyze.py` (sample sd): blank +0.025 ± 0.038 %, leaf +0.128 ± 0.030 %, blank2 -0.032 ± 0.207 %.
+  RH slope in closed phases: leaf +0.133 ± 0.024 %RH/s vs blank +0.009 %RH/s.
+- blank2's large sd comes from one spike at ~395 s (glitch), not general noise.
 
 ## 7. Open questions / next tests
 1. Breath test (blank, breathe at inlet during a closed phase) -> sign of "more CO2".

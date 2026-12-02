@@ -14,7 +14,12 @@ Pump OFF = closed chamber: transpiration raises RH, photosynthesis lowers CO2 (d
   (`f6_640` is an AS7343 name -> KeyError on this board.)
 - LED: 4 mA minimum, 2 mA steps, 20 mA max (`spec_flash,1` = 4 mA). Keep LED dose low: high dose bleaches the dye (CO2Dot saw +35 % drift).
 
-## Scripts (`script/draft-measure-porogo-rh.ipynb`)
+## Scripts (`script/`, see `script/README.md`; parameters/plots: `docs/parameters-and-plots.md`)
+- Package `script/porogo/`: `device.py` (PoroGO connection), `runs.py` (sessions, live run, save), `analysis.py` (load/summarize/plot).
+- Measure: `script/notebooks/measure.ipynb`. Analyse: `python script/analyze.py <run>`. Skills: `/porogo-analyze`, `/porogo-report`, `/porogo-firmware`.
+- Board USB id 16C0:0483 ("PoroGO"). Windows console needs `PYTHONIOENCODING=utf-8` for Δ in output.
+- `script/notebooks/draft-measure-porogo-rh.ipynb` = first exploration notebook (kept for reference).
+- `script/measurements/` is git-ignored: never commit runs unless the user names them (`git add -f`).
 - Keep ONE serial connection open per run; re-opening the USB-CDC port can reset the board (pump goes off).
 - Use `readline()` (replies end in `\n`), not fixed sleeps.
 - Saving convention: `script/measurements/<YYYY-MM-DD>/<name>_<PROTOCOL>_<DDMMYY>.png/.csv`, never overwrite (`_2`, `_3`),
