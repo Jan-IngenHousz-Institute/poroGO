@@ -27,6 +27,12 @@ Pump OFF = closed chamber: transpiration raises RH, photosynthesis lowers CO2 (d
 - User edits the notebook in VS Code: edits to the .ipynb on disk need File: Revert File to show. Prefer giving
   cell code in chat for small changes.
 
+## Repo layout and docs
+- `README.md` = folder map + doc index; `docs/poroGO-repository-guide.pdf` = same as a shareable PDF.
+- `kiCAD/` (PCB, BOM, design review `kiCAD/poroGO/claude-review.txt`) and `CAD/` (FreeCAD): do not reorganise or edit
+  unless the user asks.
+- Proposals live in `docs/` (`docs/proposal-bme280-alternative.md`: SHT45 + BMP581 instead of BME280).
+
 ## CO2 method and results
 See `docs/co2-method.md` (signal, dR/R0, R=(A0-A)/(A-Ainf), A0/Ainf measurement, session protocol, run results).
 
