@@ -1,4 +1,27 @@
+# Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Measurement data: commit runs only on purpose (git add -f)
 script/measurements/
+
+# CAD + KiCad: kept out of git until a design is confirmed complete.
+# Files already tracked stay tracked; to add a finished design: git add -f <path>
+CAD/
+kiCAD/
+
+# FreeCAD: generated output and backups
+*.FCBak
+*.FCStd1
+*.FCStd.*
+
+# KiCad: backups, lock files, per-user settings, caches
+*-backups/
+*.lck
+*.kicad_prl
+fp-info-cache
+
+# OS
+Thumbs.db
+desktop.ini

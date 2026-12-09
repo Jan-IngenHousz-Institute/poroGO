@@ -11,7 +11,7 @@ Project: `firmware/` (envs: `usb` = default, native USB-CDC; `uart` = external U
 ## Steps
 1. Make sure nothing holds the serial port (notebook `dev.close()`, close serial monitors).
 2. Build: `"$PIO" run -d firmware -e usb` - on errors, fix and rebuild; show the user the relevant error lines.
-3. Find the port: `"$PIO" device list` (board USB id 16C0:0483, product "PoroGO"; Espressif 303A in bootloader).
+3. Find the port: `"$PIO" device list` (board USB id 16C0:0483, product "PoroGO", or Espressif 303A - seen both in bootloader and in normal use, e.g. COM3 "USB Serial Device").
 4. Upload only after the user confirms (it replaces the firmware on their board):
    `"$PIO" run -d firmware -e usb -t upload --upload-port <COMx>`
    - If upload cannot connect: hold BOOT, tap RESET, release BOOT (download mode), retry.

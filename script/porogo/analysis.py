@@ -4,6 +4,9 @@
     cyc, sec = summarize(df)          # per closed phase, and mean +/- sd per section
     print(summary_markdown(df))
 
+    all_df = combine_runs({"holes2": ["fakeleaf_holes2_..."], "holes4": [...]})   # repeats in one table
+    closed_slopes(all_df).groupby("label").slope_pct_min.agg(["mean", "std", "count"])
+
 Definitions (see docs/co2-method.md):
   phase end value = mean of the last `window_s` seconds of the phase
   dRH  = RH at end of closed phase - RH at end of the flush before it            [% RH]
@@ -24,11 +27,17 @@ from .runs import DATA_DIR
 
 # -- loading ----------------------------------------------------------------------------------------
 def find_run(query: str, data_dir: Path = DATA_DIR) -> Path:
-    """A CSV path, or the most recent CSV under data_dir whose name contains `query`."""
+    """A CSV path, a run whose file name is exactly `query` (with or without .csv), else the most recent CSV
+    under data_dir whose name contains `query` (so "..._091226" no longer picks the newer "..._091226_2")."""
     p = Path(query)
     if p.suffix == ".csv" and p.exists():
         return p
-    hits = [f for f in Path(data_dir).rglob("*.csv") if query.lower() in f.stem.lower()]
+    files = list(Path(data_dir).rglob("*.csv"))
+    stem = query[:-4] if query.lower().endswith(".csv") else query
+    exact = [f for f in files if f.stem.lower() == stem.lower()]
+    if exact:
+        return max(exact, key=lambda f: f.stat().st_mtime)
+    hits = [f for f in files if query.lower() in f.stem.lower()]
     if not hits:
         raise FileNotFoundError(f"no run matching '{query}' in {data_dir}")
     return max(hits, key=lambda f: f.stat().st_mtime)
@@ -45,6 +54,36 @@ def load_run(path) -> Tuple[pd.DataFrame, dict]:
             key, _, val = line[1:].partition(":")
             meta[key.strip()] = val.strip()
     return prepare(pd.read_csv(path, comment="#")), meta
+
+
+def combine_runs(runs, data_dir: Path = DATA_DIR) -> pd.DataFrame:
+    """Several saved runs in one table, with columns label, rep (1, 2, ... per label) and file added.
+    runs = {label: [run names]} (e.g. one label per fake leaf) or a list of names (label = run name).
+    time_s, section and block stay per run: group by (label, rep, ...) when comparing."""
+    if not isinstance(runs, dict):
+        runs = {str(name): [name] for name in runs}
+    parts = []
+    for label, names in runs.items():
+        for rep, name in enumerate([names] if isinstance(names, str) else names, start=1):
+            d, meta = load_run(find_run(name, data_dir))
+            parts.append(d.assign(label=label, rep=rep, file=meta["file"]))
+    return pd.concat(parts, ignore_index=True)
+
+
+def closed_slopes(df: pd.DataFrame, skip_s: float = 2.0) -> pd.DataFrame:
+    """RH slope of every closed phase (pump 0) in %RH/min, skipping the first skip_s seconds (sensor lag).
+    Works on one run or on combine_runs() output. Per label: closed_slopes(df).groupby("label").slope_pct_min
+    .agg(["mean", "std", "count"])."""
+    df = df if "label" in df else prepare(df).assign(label="run", rep=1)
+    rows = []
+    for (label, rep, block), g in df[df["pump_pct"] == 0].groupby(["label", "rep", "block"], sort=False):
+        g = g[g["time_s"] >= g["time_s"].iloc[0] + skip_s]
+        if len(g) < 3:                                            # too short after the skip: no slope
+            continue
+        rows.append({"label": label, "rep": rep, "section": g["section"].iloc[0], "sec_name": g["sec_name"].iloc[0],
+                     "block": block, "t0": g["time_s"].iloc[0], "n": len(g),
+                     "slope_pct_min": 60 * np.polyfit(g["time_s"], g["RH_pct"], 1)[0]})
+    return pd.DataFrame(rows)
 
 
 def prepare(df: pd.DataFrame) -> pd.DataFrame:
