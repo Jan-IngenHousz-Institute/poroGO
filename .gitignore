@@ -33,3 +33,8 @@ docs/material-selection-guide.md
 # OS
 Thumbs.db
 desktop.ini
+
+# Materials research notes (local reference only, like the material selection guide)
+petg-gas-tight-printing.md
+reports/
+research_notes/
