@@ -17,7 +17,7 @@ Pump OFF = closed chamber: transpiration raises RH, photosynthesis lowers CO2 (d
 ## Scripts (`script/`, see `script/README.md`; parameters/plots: `docs/parameters-and-plots.md`)
 - Package `script/porogo/`: `device.py` (PoroGO connection), `runs.py` (sessions, live run, save), `analysis.py` (load/summarize/plot).
 - Measure: `script/notebooks/measure.ipynb`. Analyse: `python script/analyze.py <run>`. Skills: `/porogo-analyze`, `/porogo-report`, `/porogo-firmware`.
-- Board USB id 16C0:0483 ("PoroGO"). Windows console needs `PYTHONIOENCODING=utf-8` for Δ in output.
+- Board USB id 16C0:0483 ("PoroGO") or Espressif default 303A (seen 2026-12-08 on COM3); `find_port` accepts both. Windows console needs `PYTHONIOENCODING=utf-8` for Δ in output.
 - `script/notebooks/draft-measure-porogo-rh.ipynb` = first exploration notebook (kept for reference).
 - `script/measurements/` is git-ignored: never commit runs unless the user names them (`git add -f`).
 - Keep ONE serial connection open per run; re-opening the USB-CDC port can reset the board (pump goes off).
@@ -31,6 +31,12 @@ Pump OFF = closed chamber: transpiration raises RH, photosynthesis lowers CO2 (d
 - `README.md` = folder map + doc index; `docs/poroGO-repository-guide.pdf` = same as a shareable PDF.
 - `kiCAD/` (PCB, BOM, design review `kiCAD/poroGO/claude-review.txt`) and `CAD/` (FreeCAD): do not reorganise or edit
   unless the user asks.
+- `CAD/casing/`: parametric casing `build_casing.py` + spring tests `spring_test.py` (run with freecadcmd; outputs in
+  `out/casing/vN/`, `out/springtest/vN/`), see `CAD/casing/README.md`. The scripts make the geometry; every design
+  must also be easy to change in FreeCAD: key values live in a Params sheet of a design FCStd whose cells drive
+  parametric features (`CAD/casing/lever_design.FCStd` / `middle_design.FCStd`, made by `lever_design.py` /
+  `middle_design.py`), and the build reads them back. Only the 1chamber casing is built (2chamber stopped 2026-12-07).
+  Never hand-edit the generated parts themselves.
 - Proposals live in `docs/` (`docs/proposal-bme280-alternative.md`: SHT45 + BMP581 instead of BME280).
 
 ## CO2 method and results

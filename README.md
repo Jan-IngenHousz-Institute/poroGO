@@ -20,7 +20,7 @@ An overview of this repository as a PDF: [docs/poroGO-repository-guide.pdf](docs
 | `script/measurements/` | Saved runs, one folder per day (git-ignored) |
 | `docs/` | Method, parameters, results log, proposals, figures |
 | `kiCAD/` | PCB design: `poroGO/` (main board, BOM, design review notes), `piezzoPWM/` (early pump driver board) |
-| `CAD/` | FreeCAD mechanical design (chamber and housing) |
+| `CAD/` | FreeCAD mechanical design. `CAD/casing/`: parametric casing (bottom, middle, lever, slider) and spring clip test parts, outputs in `out/casing/vN/` and `out/springtest/vN/`. See [CAD/casing/README.md](CAD/casing/README.md) |
 | `.claude/skills/` | Claude Code skills: `/porogo-analyze`, `/porogo-report`, `/porogo-firmware` |
 
 ## Quick start
@@ -41,3 +41,5 @@ pio run -d firmware -e usb -t upload --upload-port <COMx>   # build and flash th
 | [docs/proposal-bme280-alternative.md](docs/proposal-bme280-alternative.md) | Proposal: SHT45 (T/RH) + BMP581 (pressure) instead of BME280 |
 | [script/README.md](script/README.md) | Script package layout and usage |
 | [kiCAD/poroGO/claude-review.txt](kiCAD/poroGO/claude-review.txt) | PCB design review findings |
+| [CAD/casing/README.md](CAD/casing/README.md) | Casing v5: parts, print settings, sensor head and dye, spring clip, spring test rounds, assembly |
+| [CAD/casing/out/casing/v5/assembly_guide.pdf](CAD/casing/out/casing/v5/assembly_guide.pdf) | Illustrated casing assembly (1chamber, slider) |

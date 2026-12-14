@@ -64,11 +64,52 @@
   RH slope in closed phases: leaf +0.133 ± 0.024 %RH/s vs blank +0.009 %RH/s.
 - blank2's large sd comes from one spike at ~395 s (glitch), not general noise.
 
+### Fake-leaf RH series, casing v5 PLA (09.12.2026) - 3 x (10 s ON, 10 s OFF), Kapton + wet paper, D1.6 holes
+- Closed-phase RH slope, %RH/min (mean ± sd, 9 phases per leaf), blocks / mixed order: 0 holes 0.1 ± 1.7 / 5.1 ± 2.3,
+  2 holes 29.6 ± 1.6 / 29.9 ± 4.2, 4 holes 37.5 ± 1.7 / 36.5 ± 7.9, 8 holes 53.2 ± 2.6 / 44.2 ± 6.8. Leak negligible (0 holes ≈ 0, exhaust stays open); blocks
+  separate cleanly; not proportional to area; mixed order scatters (carry-over, sensor +2-3 °C).
+  Report `docs/reports/2026-12-09_v5_rh_fakeleaf.pdf`, data `script/measurements/series/v51ch_pla_fakeleaf_block.csv` / `_mixed.csv` (pump off between runs).
+- Real-leaf estimate (calculation, not measured): a textbook C3 leaf loses 4.3 mmol m⁻² s⁻¹ (Nobel, *Physicochemical
+  and Environmental Plant Physiology*, via [BioNumbers 100675](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100675);
+  measured example 2.9 in [PMC3135938, table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3135938/table/tbl1)).
+  That is ~100x the 8-hole fake leaf (0.035-0.052). In the v5 chamber (933 mm³ air, 189 mm² window) it would raise
+  RH by 77-113 %/s, so the chamber saturates in < 1 s, about the BME280 response time. But the real leaf in Run 2
+  (02.12, earlier casing) rose only 0.13 %RH/s: lab leaves may transpire far less than the textbook value
+  (low light, closed stomata).
+
+### Fake-leaf RH series, casing v7 2chamber PLA (14.12.2026) - 3 x (10 s flush, 10 s measuring phase), same leaves
+- Slope in the measuring phase, %RH/min (mean ± sd, 9 phases per leaf, `python script/compare_series.py`):
+
+  | leaf | v5 1ch, pump off | v7, pump off | v7, pump off, pump ON between runs | v7, 20 % flow, in a box |
+  |---|---|---|---|---|
+  | 0 holes | 0.1 ± 1.7 | 6.1 ± 2.2 | 2.4 ± 0.8 | 3.5 ± 1.5 |
+  | 2 holes | 29.6 ± 1.6 | 15.0 ± 4.1 | 15.1 ± 7.1 | 20.1 ± 1.8 |
+  | 4 holes | 37.5 ± 1.7 | 21.2 ± 4.4 | 28.7 ± 1.0 | 27.8 ± 1.2 |
+  | 8 holes | 53.2 ± 2.6 | 21.7 ± 10.0 | 19.4 ± 14.9 | 39.2 ± 2.0 |
+  | leaf - 0 holes, / v5 (2/4/8) | 1 | 0.30 / 0.40 / 0.29 | 0.43 / 0.70 / 0.32 | 0.56 / 0.65 / 0.67 |
+- With the pump off, v7 does see the leaf (the flow model said ~0): RH starts to rise 2-3 s after the pump stops
+  (v5: 1 s), slope ~0.4-0.56 of v5, about the air-volume ratio 983/1745 mm³.
+- Carry-over: with the pump off between runs the 0-hole leaf read 6.1 (decaying 10.8 -> 3.7 within the first run,
+  right after the 4/8-hole test runs); with the pump on between runs 2.4, steady. The rest may come from the leaf
+  edge / seal.
+- With the pump off, some closed phases stay flat (no rise) for the 2- and 8-hole leaves (8 holes: 4 of 9, incl. the
+  first phase of all 3 runs), never for 4 holes. Cause unknown (paper contact behind the holes, leaf seating?).
+- Low flow (20 % duty) instead of pump off: every phase works, 2 < 4 < 8 separate cleanly, start delay 1.2-1.7 s.
+  But this series ran under a 3 L box that was not at steady state (T 20.1 -> 24.9 °C, flush-end RH 43.7 -> 32.3 %
+  over 16 min), and box and flow changed together. Next: 20 % flow without the box; box runs only after T settles.
+- The pump-ON RH level shows no leaf (< 0.3 %RH between 2/4/8 holes). The chamber pressure drops ~0.5 hPa when the
+  pump stops (flow model: ~2.5 Pa at 50 mL/min), so the pump flow is probably far above 50 mL/min: measure it.
+- Data: `script/measurements/series/v72ch_pla_fakeleaf_block.csv` (pump off), `..._block_pumpon.csv`,
+  `..._box_low20.csv`; figures `v72ch_block_pumpon_vs_off_analysis.png`, `v72ch_box_low20_vs_open_analysis.png`.
+  v5 series renamed `v51ch_pla_fakeleaf_block.csv` / `_mixed.csv` (pump off between runs).
+
 ## 7. Open questions / next tests
 1. Breath test (blank, breathe at inlet during a closed phase) -> sign of "more CO2".
 2. RH-only control: damp tissue in the chamber, no leaf, dRH ~2.5 % -> dR from humidity alone.
 3. Light vs dark leaf (foil): CO2 effect flips sign (uptake vs respiration), RH stays positive -> proves CO2.
 4. A0 (soda lime) and Ainf (pure CO2) or meter-based fit -> R proportional to CO2, ppm with alpha.
+5. Real leaf in v5: measure the closed-phase slope first. If it saturates (> ~10 %RH/s): mask a smaller window,
+   enlarge the volume, or switch to flow-through (pump on, RH in vs out).
 
 ## Reference: CO2Dot repo (`../CO2Dot`)
 - Same firmware commands (BME68x with gas instead of pump). Calibration against LI-6800 (MQTT), IR lamp + Peltier for T.
