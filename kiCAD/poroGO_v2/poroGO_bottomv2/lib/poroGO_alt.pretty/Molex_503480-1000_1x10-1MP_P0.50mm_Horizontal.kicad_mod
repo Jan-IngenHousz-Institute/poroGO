@@ -1,0 +1,244 @@
+(footprint
+	"Molex_503480-1000_1x10-1MP_P0.50mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex 503480-1000 FFC/FPC connector, 0.5 mm, 10 pins, back-flip, horizontal")
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "216c6dbe-0d3a-440e-80a5-17b849d6d47c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Molex_503480-1000_1x10-1MP_P0.50mm_Horizontal"
+		(at 0 4.5 0)
+		(layer "F.Fab")
+		(uuid "4e1cb2e9-59da-4b67-ba73-525a50156f6b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(pad
+		"1"
+		smd
+		rect
+		(at -2.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "a4037fa2-a548-4a64-a297-d98fc2bb460e")
+	)
+	(pad
+		"2"
+		smd
+		rect
+		(at -1.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "826a823a-869d-4ab6-a5f7-5115febe84e4")
+	)
+	(pad
+		"3"
+		smd
+		rect
+		(at -1.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "44950012-f009-4277-8a99-3eb2202ec893")
+	)
+	(pad
+		"4"
+		smd
+		rect
+		(at -0.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d4f250cc-89b2-4c7f-9bbf-8c1cfdfc5e24")
+	)
+	(pad
+		"5"
+		smd
+		rect
+		(at -0.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b2faa466-8d4f-4a62-86dd-3266fca6608a")
+	)
+	(pad
+		"6"
+		smd
+		rect
+		(at 0.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d61dfde7-f4ac-4ef8-854f-5b4d658c0d41")
+	)
+	(pad
+		"7"
+		smd
+		rect
+		(at 0.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "92392c8d-f63c-4a3f-ac07-9c95c647c1f9")
+	)
+	(pad
+		"8"
+		smd
+		rect
+		(at 1.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "57edf025-fdcf-42f9-9510-b4db0cea8e5a")
+	)
+	(pad
+		"9"
+		smd
+		rect
+		(at 1.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "13615c96-5133-42be-8179-ae8efce58e19")
+	)
+	(pad
+		"10"
+		smd
+		rect
+		(at 2.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b0b310bc-5605-4a47-b790-bff08499a03f")
+	)
+	(pad
+		"MP"
+		smd
+		rect
+		(at -3.04 2.2)
+		(size 0.3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "7a8bb308-c8bf-4be0-9de1-f8976ccc9adf")
+	)
+	(pad
+		"MP"
+		smd
+		rect
+		(at 3.04 2.2)
+		(size 0.3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f1cc978c-c82d-4082-8ad9-f8e632c74d91")
+	)
+	(fp_line
+		(start -3.35 -1.2)
+		(end 3.35 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "04dc37f7-e6c0-431d-a2b1-6fbf1c31b491")
+	)
+	(fp_line
+		(start 3.35 -1.2)
+		(end 3.35 2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51807c7a-9daf-4ea7-bb81-e3669e51fa6f")
+	)
+	(fp_line
+		(start 3.35 2.3)
+		(end -3.35 2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "67da08c8-ba32-4061-8ce6-219b7af43194")
+	)
+	(fp_line
+		(start -3.35 2.3)
+		(end -3.35 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e257c73-7aec-41e8-a399-ec26b6363f1e")
+	)
+	(fp_line
+		(start -3.55 -2)
+		(end 3.55 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8ec9a272-c801-49ed-a38c-8a0a0e9f5e11")
+	)
+	(fp_line
+		(start 3.55 -2)
+		(end 3.55 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "add38fa0-810d-4d9e-b594-b5106695443d")
+	)
+	(fp_line
+		(start 3.55 3.4)
+		(end -3.55 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5a7bf13-640b-41f9-9317-dbbc1f1fa72e")
+	)
+	(fp_line
+		(start -3.55 3.4)
+		(end -3.55 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e8a53208-082e-4e65-ae4e-78a9b6526b4c")
+	)
+	(fp_line
+		(start -2.65 -2)
+		(end -2.65 -0.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "041e4731-ef30-4d7c-8e82-15dc88d8ee96")
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/5034801000.step"
+		(offset
+			(xyz 0 -0.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

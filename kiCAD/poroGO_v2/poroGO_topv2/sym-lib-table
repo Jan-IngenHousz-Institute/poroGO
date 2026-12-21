@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "poroGO_top") (type "KiCad") (uri "${KIPRJMOD}/poroGO_top.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,33 @@
+MPN;Manufacturer;Description;Value;Footprint;Qty;Fitted;Refs
+CL21A106KAYNNNE;Samsung;10 uF 25 V X5R +-10% 0805;10u;C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;1;yes;C203
+GRM1885C1H101JA01D;Murata;100 pF 50 V C0G +-5% 0603;100p;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;yes;C207
+GRM188R61A106KE69D;Murata;10 uF 10 V X5R +-10% 0603;10u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;3;yes;C15 C20 C201
+GRM188R61A225KE34D;Murata;2.2 uF 10 V X5R +-10% 0603;2.2u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;3;yes;C9 C10 C21
+GRM188R61H105KAALD;Murata;1 uF 50 V X5R +-10% 0603;1u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;6;yes;C17 C18 C204 C205 C206 C208
+GRM188R71H102KA01D;Murata;1 nF 50 V X7R +-10% 0603;1n;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;yes;C202
+GRM188R71H104KA93D;Murata;100 nF 50 V X7R +-10% 0603;100n;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;2;yes;C16 C19
+1N5819W;Shenzhen Slkormicro;Schottky diode 40 V 1 A, SOD-123F;1N5819W;D_SOD-123F;1;yes;D201
+LS R976-NR-1;ams-OSRAM;LED red 633 nm, Vf 2.0 V, 0805;LS R976-NR-1;D_0805_2012Metric_Pad1.15x1.40mm_HandSolder;2;yes;D2 D3
+5034801000;Molex;FFC/FPC connector 10-pin 0.5 mm pitch, right angle, dual contact;TopBoard / MainBoard;Molex_503480-1000_1x10-1MP_P0.50mm_Horizontal;1;yes;J1
+SRN3015TA-100M;Bourns;Power inductor 10 uH +-20%, Isat 0.75 A, Irms 0.8 A, 3.0 x 3.0 mm;10u;L_1210_3225Metric_Pad1.42x2.65mm_HandSolder;1;yes;L201
+MZB1001T02;Murata;Piezo microblower (air pump), 10-20 Vpp ~26 kHz drive, wired to the 2-pin pads;Piezo pump 1 / Piezo pump 2;PinHeader_1x02_P2.54mm_Vertical;1;yes;P201
+ZXTC4591AMCQTA;Diodes Inc;NPN/PNP transistor pair 40 V, W-DFN3020-8;ZXTC4591AMCQTA;W-DFN3020-8_3x2mm_P0.65mm;1;yes;Q201
+RC0603FR-07100KL;Yageo;100 kohm +-1% 0.1 W 0603;100k / 100K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;yes;R203 R204
+RC0603FR-07100RL;Yageo;100 ohm +-1% 0.1 W 0603;100;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R208
+RC0603FR-0710KL;Yageo;10 kohm +-1% 0.1 W 0603;10k / 10K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;yes;R2 R213
+RC0603FR-0715RL;Yageo;15 ohm +-1% 0.1 W 0603;15;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R205
+RC0603FR-071K5L;Yageo;1.5 kohm +-1% 0.1 W 0603;1.5k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R206
+RC0603FR-07200KL;Yageo;200 kohm +-1% 0.1 W 0603;200k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R202
+RC0603FR-0724KL;Yageo;24 kohm +-1% 0.1 W 0603;24k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R210
+RC0603FR-07270KL;Yageo;270 kohm +-1% 0.1 W 0603;270k / 270K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R207
+RC0603FR-074K7L;Yageo;4.7 kohm +-1% 0.1 W 0603;4.7k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;yes;R211 R212
+RC0603FR-076K8L;Yageo;6.8 kohm +-1% 0.1 W 0603;6.8k / 6.8K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;yes;R201
+AS7343L-DLGM;ams-OSRAM;Spectral sensor, I2C;AS7343L;PSON80P310X200X110-8N;2;yes;U1 U3
+BME280;Bosch Sensortec;Humidity, pressure, temperature sensor, I2C, LGA-8;BME280;Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering;1;yes;U2
+DG4157EDL-T1-GE3;Vishay;SPDT analog switch 1.65-5.5 V, SC-70-6;DG4157E;SOT-363_SC-70-6;1;yes;U6
+LM7321MF/NOPB;Texas Instruments;Op amp rail-to-rail, high output current, SOT-23-5;LM7321;SOT-23-5;1;yes;U202
+MT3608;Aerosemi;Boost converter 2 A switch, 1.2 MHz, SOT-23-6;MT3608;SOT-23-6;1;yes;U201
+SHT45-AD1B-R2;Sensirion;Humidity and temperature sensor +-1 %RH, I2C, DFN-4;SHT45-AD1B;Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad;1;yes;U5
+XC6206P182MR-G;Torex;LDO 1.8 V, SOT-23;XC6206P182MR;SOT-23-3 / SOT-23;1;yes;U4
+RC0603FR-070RL;Yageo;0 ohm jumper, 0603;0;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;0;DNP;R1
+RC0603FR-074K7L;Yageo;4.7 kohm +-1% 0.1 W 0603;4.7k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;0;DNP;R5 R6 R7 R8

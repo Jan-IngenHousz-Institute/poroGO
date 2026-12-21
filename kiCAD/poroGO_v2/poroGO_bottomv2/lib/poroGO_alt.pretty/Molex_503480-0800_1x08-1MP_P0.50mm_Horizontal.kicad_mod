@@ -1,0 +1,226 @@
+(footprint
+	"Molex_503480-0800_1x08-1MP_P0.50mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex 503480-0800 FFC/FPC connector, 0.5 mm, 8 pins, back-flip, horizontal")
+	(property
+		"Reference"
+		"REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "b2882195-bc0b-4ea9-b7fd-d41474270d4d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Molex_503480-0800_1x08-1MP_P0.50mm_Horizontal"
+		(at 0 4.5 0)
+		(layer "F.Fab")
+		(uuid "328d9291-0a34-481b-bf2f-9735a99b8d89")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(pad
+		"1"
+		smd
+		rect
+		(at -1.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f0a5cb84-a969-4ed4-a80b-76fe6443d764")
+	)
+	(pad
+		"2"
+		smd
+		rect
+		(at -1.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8d4d050b-39d0-46ee-9b7e-0f6b0d33f7ec")
+	)
+	(pad
+		"3"
+		smd
+		rect
+		(at -0.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0275bf62-5a41-422f-9cd5-1071f309126f")
+	)
+	(pad
+		"4"
+		smd
+		rect
+		(at -0.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bb1565be-b916-4cde-a803-15c1db3a539b")
+	)
+	(pad
+		"5"
+		smd
+		rect
+		(at 0.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e475227b-4788-439b-9c4b-494107856eef")
+	)
+	(pad
+		"6"
+		smd
+		rect
+		(at 0.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "72e8f3e8-f564-4d77-be79-db96139903b8")
+	)
+	(pad
+		"7"
+		smd
+		rect
+		(at 1.25 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "24d8c3aa-bf24-4281-86c7-12043adee069")
+	)
+	(pad
+		"8"
+		smd
+		rect
+		(at 1.75 -1.15)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5adb3abb-ef37-41aa-a4fe-10fdffd8bb14")
+	)
+	(pad
+		"MP"
+		smd
+		rect
+		(at -2.54 2.2)
+		(size 0.3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f567798d-66f9-4c80-a69d-1f111b4247bd")
+	)
+	(pad
+		"MP"
+		smd
+		rect
+		(at 2.54 2.2)
+		(size 0.3 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "a60a0ef8-db77-45c2-be20-c09aafc3620a")
+	)
+	(fp_line
+		(start -2.85 -1.2)
+		(end 2.85 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "043c10e6-eccd-4d67-86b9-174167fd2fad")
+	)
+	(fp_line
+		(start 2.85 -1.2)
+		(end 2.85 2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "706053a6-297d-4937-bc80-a949a4e5d554")
+	)
+	(fp_line
+		(start 2.85 2.3)
+		(end -2.85 2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ba115b0a-6efe-49bf-921c-b610e7ccfc40")
+	)
+	(fp_line
+		(start -2.85 2.3)
+		(end -2.85 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aec14b17-3968-4eed-8462-15852fd324c2")
+	)
+	(fp_line
+		(start -3.05 -2)
+		(end 3.05 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6d5c74dd-1af9-4d17-b66f-e2611f7a5713")
+	)
+	(fp_line
+		(start 3.05 -2)
+		(end 3.05 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f28d4c3e-8776-4fb1-b3c0-c2e6f7ffe41a")
+	)
+	(fp_line
+		(start 3.05 3.4)
+		(end -3.05 3.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "65b6abef-2c62-493b-8924-70753508ae1d")
+	)
+	(fp_line
+		(start -3.05 3.4)
+		(end -3.05 -2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "71360902-b392-4df7-9665-9e43d4e09723")
+	)
+	(fp_line
+		(start -2.15 -2)
+		(end -2.15 -0.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "081b942c-a930-47ed-ac70-168560d85ca3")
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/5034800800.step"
+		(offset
+			(xyz 0 -0.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "poroGO_alt")(type "KiCad")(uri "${KIPRJMOD}/lib/poroGO_alt.pretty")(options "")(descr "poroGO SHT45+BMP581 alternative: BMP581"))
+)

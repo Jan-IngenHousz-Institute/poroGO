@@ -1,0 +1,72 @@
+MPN;Manufacturer;Description;Value;Footprint;Qty main;Qty top;Qty per set;Fitted;Refs main;Refs top
+CL21A106KAYNNNE;Samsung;10 uF 25 V X5R +-10% 0805;10u;C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;1;1;2;yes;C203;C203
+GRM1885C1H101JA01D;Murata;100 pF 50 V C0G +-5% 0603;100p;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;1;2;yes;C207;C207
+GRM1885C1H220JA01D;Murata;22 pF 50 V C0G +-5% 0603;22p;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;0;1;yes;C117;
+GRM188R61A106KE69D;Murata;10 uF 10 V X5R +-10% 0603;10u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;15;3;18;yes;C101 C102 C104 C105 C110 C111 C112 C113 C114 C115 C116 C201 C301 C505 C506;C15 C20 C201
+GRM188R61A225KE34D;Murata;2.2 uF 10 V X5R +-10% 0603;2.2u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;2;3;5;yes;C503 C504;C9 C10 C21
+GRM188R61H105KAALD;Murata;1 uF 50 V X5R +-10% 0603;1u;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;7;6;13;yes;C204 C205 C206 C208 C303 C501 C502;C17 C18 C204 C205 C206 C208
+GRM188R71H102KA01D;Murata;1 nF 50 V X7R +-10% 0603;1n;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;1;2;yes;C202;C202
+GRM188R71H104KA93D;Murata;100 nF 50 V X7R +-10% 0603;100n;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;8;2;10;yes;C107 C108 C119 C302 C304 C507 C508 C509;C16 C19
+GRM188R71H473KA61D;Murata;47 nF 50 V X7R +-10% 0603;47n;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;0;1;yes;C103;
+GRM21BR60J107ME15L;Murata;100 uF 6.3 V X5R +-20% 0805;100u;C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;1;0;1;yes;C109;
+T495X477K010ATE100;KEMET;470 uF 10 V +-10% tantalum, ESR 100 mohm, case X 7343-43;470u;CP_EIA-7343-43_Kemet-X_HandSolder;2;0;2;yes;C106 C118;
+1N5819W;Shenzhen Slkormicro;Schottky diode 40 V 1 A, SOD-123F;1N5819W;D_SOD-123F;1;1;2;yes;D201;D201
+IN-PI554FCH;Inolux;RGB LED with driver IC, WS2812-type, 5 V, 5.0 x 5.0 mm;IN-PI554FCH;LED_Inolux_IN-PI554FCH_PLCC4_5.0x5.0mm_P3.2mm;1;0;1;yes;D301;
+LS R976-NR-1;ams-OSRAM;LED red 633 nm, Vf 2.0 V, 0805;LS R976-NR-1;D_0805_2012Metric_Pad1.15x1.40mm_HandSolder;2;2;4;yes;D501 D502;D2 D3
+LTST-C171GKT;Lite-On;LED green 569 nm, Vf 2.1 V, 0805;CHG;LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder;1;0;1;yes;D101;
+TSS83L45;TBD;Schottky rectifier 45 V 3 A, SOD-128;TSS83L45;D_SOD-128;1;0;1;yes;D102;
+HI0603R300R-10;Laird;Ferrite bead 30 ohm @ 100 MHz, 5 A, 0603;HI0603R300R;L_0603_1608Metric_Pad1.05x0.95mm_HandSolder;1;0;1;yes;FB101;
+MF-PSML200/6-2;Bourns;PTC resettable fuse 2 A hold, 4 A trip, 6 V, 0805;MF-PSML200/6-2;Fuse_0805_2012Metric_Pad1.15x1.40mm_HandSolder;2;0;2;yes;F101 F102;
+5034800800;Molex;FFC/FPC connector 8-pin 0.5 mm pitch, right angle, dual contact;Ambit A / Ambit B;Molex_503480-0800_1x08-1MP_P0.50mm_Horizontal;2;0;2;yes;J401 J402;
+5034801000;Molex;FFC/FPC connector 10-pin 0.5 mm pitch, right angle, dual contact;TopBoard / MainBoard;Molex_503480-1000_1x10-1MP_P0.50mm_Horizontal;1;1;2;yes;J403;J1
+SM06B-SRSS-TB(LF)(SN);JST;JST SH header 6-pin 1.0 mm pitch, right angle, SMD;Aux;JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal;1;0;1;yes;J404;
+SWR201-NRTN-S04-SA-WH;Sullins;Header 4-pin 2.00 mm pitch, vertical (battery);Battery;Sullins_SWR201_1x04_P2.00mm;1;0;1;yes;J102;
+TYPE-C-31-M-12;Korean Hroparts Elec;USB-C receptacle 16-pin (USB 2.0), SMD;USB_C;USB_C_Receptacle_HRO_TYPE-C-31-M-12;1;0;1;yes;J101;
+0530CDMCCDS-1R2MC;Sumida;Power inductor 1.2 uH +-20%, Isat 11.5 A, DCR 16 mohm, 5.7 x 5.4 x 3.0 mm;1.2u;L_1210_3225Metric_Pad1.42x2.65mm_HandSolder / L_1812_4532Metric_Pad1.30x3.40mm_HandSolder;2;0;2;yes;L101 L102;
+SRN3015TA-100M;Bourns;Power inductor 10 uH +-20%, Isat 0.75 A, Irms 0.8 A, 3.0 x 3.0 mm;10u;L_1210_3225Metric_Pad1.42x2.65mm_HandSolder;1;1;2;yes;L201;L201
+MZB1001T02;Murata;Piezo microblower (air pump), 10-20 Vpp ~26 kHz drive, wired to the 2-pin pads;Piezo pump 1 / Piezo pump 2;PinHeader_1x02_P2.54mm_Vertical;1;1;2;yes;P201;P201
+2N7002-7-F;Diodes Inc;N-MOSFET 60 V, SOT-23;2N7002;SOT-23;1;0;1;yes;Q402;
+DMG2305UX-7;Diodes Inc;P-MOSFET -20 V 4.2 A, 52 mohm @ -4.5 V, SOT-23;DMG2305UX;SOT-23;2;0;2;yes;Q101 Q401;
+SIA461DJ-T1-GE3;Vishay;P-MOSFET -20 V 12 A, 55 mohm, PowerPAK SC-70-6;SIA461DJ;sc70-6Lt;1;0;1;yes;Q102;
+ZXTC4591AMCQTA;Diodes Inc;NPN/PNP transistor pair 40 V, W-DFN3020-8;ZXTC4591AMCQTA;W-DFN3020-8_3x2mm_P0.65mm;1;1;2;yes;Q201;Q201
+RC0603FR-07100KL;Yageo;100 kohm +-1% 0.1 W 0603;100k / 100K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;5;2;7;yes;R107 R203 R204 R410 R411;R203 R204
+RC0603FR-07100RL;Yageo;100 ohm +-1% 0.1 W 0603;100;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;1;3;yes;R118 R208;R208
+RC0603FR-0710KL;Yageo;10 kohm +-1% 0.1 W 0603;10k / 10K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;9;2;11;yes;R104 R213 R301 R302 R401 R402 R403 R502 R503;R2 R213
+RC0603FR-07130KL;Yageo;130 kohm +-1% 0.1 W 0603;130k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;0;2;yes;R105 R111;
+RC0603FR-0715RL;Yageo;15 ohm +-1% 0.1 W 0603;15;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R205;R205
+RC0603FR-0716KL;Yageo;16 kohm +-1% 0.1 W 0603;16k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;0;2;yes;R116 R117;
+RC0603FR-0718KL;Yageo;18 kohm +-1% 0.1 W 0603;18k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;3;0;3;yes;R114 R119 R120;
+RC0603FR-071K5L;Yageo;1.5 kohm +-1% 0.1 W 0603;1.5k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R206;R206
+RC0603FR-07200KL;Yageo;200 kohm +-1% 0.1 W 0603;200k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R202;R202
+RC0603FR-0724KL;Yageo;24 kohm +-1% 0.1 W 0603;24k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R210;R210
+RC0603FR-07270KL;Yageo;270 kohm +-1% 0.1 W 0603;270k / 270K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R207;R207
+RC0603FR-072K2L;Yageo;2.2 kohm +-1% 0.1 W 0603;2.2k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;6;0;6;yes;R404 R405 R406 R407 R408 R409;
+RC0603FR-072KL;Yageo;2 kohm +-1% 0.1 W 0603;2k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;3;0;3;yes;R103 R112 R115;
+RC0603FR-0730KL;Yageo;30 kohm +-1% 0.1 W 0603;30k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;0;1;yes;R108;
+RC0603FR-0747KL;Yageo;47 kohm +-1% 0.1 W 0603;47k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;0;1;yes;R106;
+RC0603FR-074K7L;Yageo;4.7 kohm +-1% 0.1 W 0603;4.7k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;2;4;yes;R211 R212;R211 R212
+RC0603FR-07510RL;Yageo;510 ohm +-1% 0.1 W 0603;510;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;0;1;yes;R303;
+RC0603FR-075K1L;Yageo;5.1 kohm +-1% 0.1 W 0603;5.1k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;0;2;yes;R101 R102;
+RC0603FR-07680RL;Yageo;680 ohm +-1% 0.1 W 0603;680;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;0;1;yes;R113;
+RC0603FR-076K8L;Yageo;6.8 kohm +-1% 0.1 W 0603;6.8k / 6.8K;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;1;1;2;yes;R201;R201
+OS102011MA1Q;C&K;Slide switch SPDT, right angle THT, 0.1 A 12 V;POWER;SW_Slide_SPDT_Angled_CK_OS102011MA1Q;1;0;1;yes;SW101;
+TL3301NF260QG;E-Switch;Tactile switch SPST-NO 6 x 6 mm, 260 gf, SMD;RESET / BOOT;SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG;2;0;2;yes;SW301 SW302;
+AP431SBN1TR-G1;Diodes Inc;Shunt regulator, 2.5 V ref +-1%, SOT-23;AP431;SOT-23;1;0;1;yes;U105;
+AS7343L-DLGM;ams-OSRAM;Spectral sensor, I2C;AS7343L;PSON80P310X200X110-8N;1;2;3;yes;U502;U1 U3
+BME280;Bosch Sensortec;Humidity, pressure, temperature sensor, I2C, LGA-8;BME280;Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering;1;1;2;yes;U503;U2
+DG4157EDL-T1-GE3;Vishay;SPDT analog switch 1.65-5.5 V, SC-70-6;DG4157E;SOT-363_SC-70-6;1;1;2;yes;U506;U6
+ESP32-S3-WROOM-1-N16R2;Espressif;ESP32-S3 Wi-Fi/BLE module, 16 MB flash, 2 MB PSRAM;ESP32-S3-WROOM-1-N16R2;ESP32-S3-WROOM-1_EdgeAntenna;1;0;1;yes;U301;
+IP4234CZ6,115;Nexperia;USB ESD protection 2 channel, SOT-457;IP4234CZ6;SC-74-6_1.55x2.9mm_P0.95mm;1;0;1;yes;U101;
+LM7321MF/NOPB;Texas Instruments;Op amp rail-to-rail, high output current, SOT-23-5;LM7321;SOT-23-5;1;1;2;yes;U202;U202
+MIC5219-3.3YM5-TR;Microchip;LDO 3.3 V 500 mA, SOT-23-5;MIC5219-3.3;SOT-23-5;1;0;1;yes;U103;
+MIC6211YM5-TR;Microchip;Op amp, SOT-23-5;MIC6211;SOT-23-5;1;0;1;yes;U106;
+MP2731GQC-0000-Z;MPS;1-cell Li-ion charger with power path, I2C, QFN-26;MP2731GQC;MPS_QFN-26-35mmx35mm;1;0;1;yes;U102;
+MT3608;Aerosemi;Boost converter 2 A switch, 1.2 MHz, SOT-23-6;MT3608;SOT-23-6;2;1;3;yes;U104 U201;U201
+SHT45-AD1B-R2;Sensirion;Humidity and temperature sensor +-1 %RH, I2C, DFN-4;SHT45-AD1B;Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad;1;1;2;yes;U504;U5
+TMAG5273A1QDBVR;Texas Instruments;3D Hall sensor, I2C, SOT-23-6;TMAG5273A1;SOT-23-6;1;0;1;yes;U505;
+XC6206P182MR-G;Torex;LDO 1.8 V, SOT-23;XC6206P182MR;SOT-23-3 / SOT-23;1;1;2;yes;U501;U4
+;;Pin header 1x14 1.27 mm pitch (not fitted);ESP_L;PinHeader_1x14_P1.27mm_Vertical;0;0;0;DNP;J301;
+;;Pin header 1x14 1.27 mm pitch (not fitted);ESP_R;PinHeader_1x14_P1.27mm_Vertical;0;0;0;DNP;J302;
+RC0603FR-070RL;Yageo;0 ohm jumper, 0603;0;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;0;0;0;DNP;R504;R1
+RC0603FR-072KL;Yageo;2 kohm +-1% 0.1 W 0603;2k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;0;0;0;DNP;R109 R110;
+RC0603FR-074K7L;Yageo;4.7 kohm +-1% 0.1 W 0603;4.7k;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;0;0;0;DNP;;R5 R6 R7 R8

@@ -1,0 +1,65 @@
+(footprint "MountingHole_1.7mm_NPTH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "NPTH 1.7 mm - was a net-less via in the source piezzo project (mechanical hole); converted during poroGO merge cleanup")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9725cf85-26c8-43e2-8601-61b21eea693a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_1.7mm_NPTH"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2d659cf8-da46-475b-b25d-511c7de1b421")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "608a9119-6623-4c9e-a71b-ea492ab44455")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mechanical hole from piezzo source board"
+		(at 0 6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0101c9ba-841b-4673-97d9-155b25be9693")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1.7)
+		(layers "*.Cu")
+		(uuid "f56141c1-dfa5-4598-a55a-3ba067753bea")
+	)
+	(embedded_fonts no)
+)
